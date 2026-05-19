@@ -1,0 +1,26 @@
+# Workspace clutter
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor folders
+.idea/
+.vscode/
+
+# Flutter generated files when viewed from the repo root
+fitlife_app/.dart_tool/
+fitlife_app/build/
+fitlife_app/.flutter-plugins
+fitlife_app/.flutter-plugins-dependencies
+
+# Symfony generated/dependency files when viewed from the repo root
+fitlife_backend/var/
+fitlife_backend/vendor/
+fitlife_backend/.env
+fitlife_backend/.env.dev
+fitlife_backend/.env.test
+fitlife_backend/.env.local
+fitlife_backend/.env.local.php
+fitlife_backend/.env.*.local
+fitlife_backend/public/bundles/
+fitlife_backend/public/assets/
